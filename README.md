@@ -22,7 +22,7 @@ Age Verification - Ensures students are above 18
 Toast Notifications - Feedback on successful registrations
 
 🚀 Live Demo
-[Add your GitHub Pages or Netlify link here]
+[[Add your GitHub Pages or Netlify link here]](https://praveenkumar19.github.io/REGISTRATION-PORTAL/)
 
 🛠️ Technologies Used
 HTML5 - Semantic structure
@@ -37,7 +37,7 @@ Google Fonts - Fraunces, Work Sans, JetBrains Mono
 Clone the repository:
 
 bash
-git clone https://github.com/yourusername/abc-training-portal.git
+git clone [https://github.com/yourusername/abc-training-portal.git](https://praveenkumar19.github.io/REGISTRATION-PORTAL/)
 Navigate to the project folder:
 
 bash
