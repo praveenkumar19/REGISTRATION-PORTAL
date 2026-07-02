@@ -37,7 +37,7 @@ Google Fonts - Fraunces, Work Sans, JetBrains Mono
 Clone the repository:
 
 bash
-git clone [https://github.com/yourusername/abc-training-portal.git](https://praveenkumar19.github.io/REGISTRATION-PORTAL/)
+git clone [https://github.com/praveenkumar19/REGISTRATION-PORTAL.git]
 Navigate to the project folder:
 
 bash
